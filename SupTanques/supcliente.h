@@ -9,7 +9,7 @@
 #include <mutex>
 #include "MySocket/mysocket.h"
 
-/* ACRESCENTAR */
+
 
 class SupCliente
 {

@@ -220,6 +220,11 @@ void SupServidor::thr_server_main(void)
   // variaveis auxiliares para checagem de estados
   mysocket_status iResult;
 
+  tcp_mysocket t; // socket temporario
+
+  // Dados da nova conexao
+  string login, password;
+
   // iteradores da lista de usuario
   iterUser iU, iU2;
 
